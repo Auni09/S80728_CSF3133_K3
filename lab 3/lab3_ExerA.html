@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bakery Online Order Page</title>
+</head>
+<body>
+
+     <!-- 1. Header Section -->
+    <div id="header">
+        <h1>Welcome to Auni's Bakery! <span> A little joy, freshly baked</span></h1>
+    </div>
+
+    <!-- 2. Navigation section -->
+     <div id="nav">
+        <a href="#home">Home</a> | <a href="#menu">Menu</a> | <a href="#order">Order now</a>
+     </div>
+
+     <!-- 3. Content section -->
+      <div id="content">
+        <h2>Welcome to our bakery</h2>
+        <p>Welcome to <strong>CampusBake</strong>! We bake<em>fresh</em> treats just for you. <span style="color:pink;">Fast pickup available!</span> Check out our <a href="@order">order form</a> below.</p>
+
+        <!-- Order Form -->
+         <div id="order-form-container">
+            <h3>Pre-Order Form</h3>
+<form action="" oninput="z.value=(parseInt(x.value)*3)+(parseInt(y.value)*5)">                <p>
+                    <label>Customer Name:
+                        <input type="text" name="custoerName" placeholder="Enter your full name" required autofocus>
+                    </label>
+                </p>
+
+                <p>
+                    <label>Phone Number:
+                        <input type="tel" name="phone" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>E-mail:
+                        <input type="email" name="email" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>Pick-up Date:
+                        <input type="date" name="pickupDate" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>Flavour:
+                        <input type="flavourList" name="flavour" required>
+                    </label>
+                    <datalist id="flavourList">
+                        <option value="Chocholate Fudge">
+                            <option value="Vanilla">
+                                <option value="Red Velvet">
+                                    <option value="Matcha">
+                                    </datalist>
+                </p>
+
+                <p>
+                    <label>Icing Colour:
+                        <input type="color" name="icingColour" value="#eab3e6">
+                    </label>
+                </p>
+
+                <p>
+                    <label>Sweetness Level (1 - 5):
+                        <input type="range" name="sweetness" min="1" max="5" step="1" values="3">
+                    </label>
+                </p>
+
+                <p>
+                    <h2>Cupcake Price Calculator</h2> 
+
+Cupcakes(RM3 each): <input type="number" id="x" name="cupcakes" min"0" value="0"><br><br>
+Cake Slice(RM5 each): <input type="number" id="y" name="cake" min="0" value="0"><br><br>
+
+Total Price: RM <output name="z" for="x y">0</output><br><br>
+    <!-- Sidebar Section -->
+     <div id="sidebar">
+        <h3>Price List</h3>
+        <ul>
+            <li>Cupcake: RM 3.00 each &amp; Orders &gt; 10 pieces get a free drink!</li>
+            <li>Cake Slices: RM 5.00 each</li>
+            <li>Special Pastries: RM 4.50 each</li>
+            <li>Beverages: RM 2.50 each</li>
+        </ul>
+    </div>
+
+    <!-- Footer Section-->
+     <div id="footer">
+        <p>&copy; 2026 CampusBake&reg;. All rights reserved.&nbsp;&euro;5 min order for delivery.&nbsp;&euro;1 surcharge applies.</p>
+     </div>
+
+    </body>
+    </html>
+
+
+
+
