@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Café Campus</title>
+    <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+    <!-- Error 1 (Line 9): list-style-type: no; corrected to none.
+         Error 2 (Line 16): a:active property fixed/adjusted.
+         Error 3 (Line 17): text-decoration: overlined corrected to overline.
+         Error 4 (Line 22): #highlight corrected to class selector .highlight.
+         Error 5 (Line 34): href="menu" corrected to href="#menu".
+         Error 6 (Line 53-56): Added controls attribute and corrected video source type to video/mp4.
+         Error 7 (Line 53): Added responsive width/height attributes (max-width/height).
+         Error 8 (Line 59): &copy corrected to &copy; entity with semicolon. -->
+
+    <!-- Navigation bar -->
+    <header>
+        <h1>e-Café Campus</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2>Today's Menu</h2>
+        <p class="intro">Freshly brewed coffee and local delights every day.</p>
+        <article id="item">
+            <h3>Kopi Tarik</h3>
+            <p>Only <span class="old-price">RM 4.50</span> <span class="highlight">RM 3.50</span></p>
+        </article>
+        <article id="item">
+            <h3>Nasi Lemak</h3>
+            <p>Only <span class="old-price">RM 6.00</span> <span class="highlight">RM 5.00</span></p>
+        </article>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video">
+        <h2>Watch Our Story</h2>
+        <figure>
+            <video controls style="max-width: 100%; height: auto;">
+                <source src="cafe.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <figcaption>A brief look behind the scenes at e-Café Campus.</figcaption>
+        </figure>
+    </section>
+
+    <!-- Feedback Form Section -->
+    <section id="feedback">
+        <h2>Customer Feedback</h2>
+        <form class="feedback-form" action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Visit Type:</label>
+            <input type="radio" id="dine-in" name="visit-type" value="Dine-in" checked>
+            <label for="dine-in" class="inline">Dine-in</label>
+            <input type="radio" id="take-away" name="visit-type" value="Take-away">
+            <label for="take-away" class="inline">Take-away</label>
+
+            <label>Favourite Items:</label>
+            <input type="checkbox" id="fav1" name="fav" value="Kopi Tarik">
+            <label for="fav1" class="inline">Kopi Tarik</label>
+            <input type="checkbox" id="fav2" name="fav" value="Nasi Lemak">
+            <label for="fav2" class="inline">Nasi Lemak</label>
+            <input type="checkbox" id="fav3" name="fav" value="Pastries">
+            <label for="fav3" class="inline">Pastries</label>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+        <address>
+            Contact us at: <a href="mailto:info@ecafe.campus.edu">info@ecafe.campus.edu</a>
+        </address>
+        <p>&copy; 2026 e-Café Campus</p>
+    </footer>
+</body>
+</html>

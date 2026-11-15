@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading Book - Book Lovers Haven</title>
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Internal CSS -->
+    <style>
+        .tagline {
+            font-style: italic;
+            color: #e6d5b8;
+            font-size: 1.05rem;
+        }
+        .caption-note {
+            font-size: 0.9rem;
+            color: #6e472b;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <h1>Reading Nook</h1>
+        <p class="tagline">"A room without books is like a body without a soul."</p>
+        <nav>
+            <ul>
+                <li><a href="#reviews">Book Reviews</a></li>
+                <li><a href="#trailer">Review Video</a></li>
+                <li><a href="#club">Join Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- Section 1: Book Reviews using Article -->
+        <section id="reviews">
+            <h2>Featured Book Reviews</h2>
+            <article>
+                <h3>1. The Midnight Library – Matt Haig</h3>
+                <p>Nora Seed finds herself in a mysterious library between life and death, where every book gives her the chance to experience a different life based on choices she could have made. Highly touching and great for self-reflection.</p>
+            </article>
+            <article>
+                <h3>2. Atomic Habits – James Clear</h3>
+                <p>A practical non-fiction book about how tiny, consistent changes can yield massive impacts on daily routines and a student's overall productivity.</p>
+            </article>
+        </section>
+
+        <!-- Section 2: Insert Media (Video with Captions) -->
+        <section id="trailer">
+            <h2>Video &amp; Reading Recommendations</h2>
+            <p>Watch this week's book summaries and cozy reading ambiance:</p>
+            <div class="video-container">
+                <video controls crossorigin="anonymous">
+                    <!-- Make sure to have a video file named book-review.mp4 or change name accordingly -->
+                    <source src="book-review.mp4" type="video/mp4">
+                    <!-- Mandatory caption track element -->
+                    <track src="subtitles.vtt" kind="subtitles" srclang="en" label="English" default>
+                    Your browser does not support the video tag.
+                </video>
+                <p class="caption-note">*English subtitles are provided for better accessibility.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Interactive Elements (Book Club Registration Form) -->
+        <section id="club">
+            <h2>Book Club Registration</h2>
+            <p>Share your reading interests to receive weekly book recommendations!</p>
+            <form action="#" method="POST">
+                
+                <!-- Text Input: Name -->
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+
+                <!-- Text Input: Email -->
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+
+                <!-- Radio Buttons: Gender -->
+                <div class="form-group">
+                    <label>Gender:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="male"> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                    </div>
+                </div>
+
+                <!-- Checkboxes: Favorite Hobbies / Reading Genres -->
+                <div class="form-group">
+                    <label>Hobbies &amp; Favorite Genres:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="hobbies" value="fiction"> Fiction Novels</label>
+                        <label><input type="checkbox" name="hobbies" value="nonfiction"> Non-Fiction</label>
+                        <label><input type="checkbox" name="hobbies" value="journaling"> Journaling</label>
+                        <label><input type="checkbox" name="hobbies" value="cafe"> Café Reading</label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit">Submit Registration</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Reading Nook | Lab 4 HTML5 &amp; CSS Assignment.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="'en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Visit Terengganu - Discover Gem of the East Coast</title>
+
+        <link rel="stylesheet" href="style.css">
+
+        <style>        
+        .hero-subtitle {
+            font-style: italic;
+            color: #f1c40f;
+            letter-spacing: 2px;
+        }
+
+        .meter-status {
+            font-weight: bold;
+            color: #d35400;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .old-price {
+      text-decoration: line-through;
+      color: #888; 
+      margin-right: 5px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #d9534f;
+    }
+
+
+    </style>
+</head>
+<body>
+
+    <header id="top">
+        <h1>Visit Terengganu 2026</h1>
+        <p class="hero-subtitle">Beautiful Culture, Breathtaking Islands, Unforgettable Memories</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#video">Watch Video</a></li>
+            <li><a href="#trip">Book Trip</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="destinations">
+            <h2>Top Destinations & Promotional Packages</h2>
+            
+            <p>Grab your discount tickets before all seats are taken for the upcoming semester break trip!</p>
+
+        <label for="seat-meter">Trip Seats Status:</label>
+            <meter id="seat-meter" min="0" max="40" value="28">28 out of 40 seats filled</meter>
+            <span class="meter-status">28 / 40 Seats Filled (Book Soon!)</span>
+
+            <div class="card-container">
+                <!-- Article 1 -->
+                <article class="card">
+                    <h3>Redang Island Snorkeling</h3>
+                    <p>Crystal clear turquoise waters, white sand beaches, and vibrant sea turtle sanctuaries await you.</p>
+                    <p>Price: <span class="old-price">RM 299</span> <span class="price">RM 199</span></p>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="card">
+                    <h3>Kapas Island Day Tour</h3>
+                    <p>A tranquil getaway perfect for relaxing, kayaking, and underwater photography away from crowds.</p>
+                    <p>Price: <span class="old-price">RM 150</span> <span class="price">RM 99</span></p>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="card">
+                    <h3>Taman Tamadun Islam & Mosque</h3>
+                    <p>Explore famous architectural replicas of Islamic heritage alongside the iconic Crystal Mosque.</p>
+                    <p>Price: <span class="old-price">RM 80</span> <span class="price">RM 45</span></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 2: Video -->
+        <section id="video">
+            <h2>Experience Terengganu</h2>
+            <figure class="center">
+                <video controls width="640" height="360">
+                    <source src="terengganu_promo.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <figcaption class="caption">Explore the breathtaking sights and rich culture of Terengganu, Malaysia.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Section 3: Trip Interest Form -->
+        <section id="trip">
+            <h2>Register Your Interest</h2>
+            <form action="#" method="post" class="trip-form">
+                
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="user_name" placeholder="e.g. Ahmad Razak" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="user_email" placeholder="e.g. ahmad@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Traveller Type:</label><br>
+                    <input type="radio" id="student" name="traveller_type" value="student" checked>
+                    <label for="student">Student</label>
+                    
+                    <input type="radio" id="staff" name="traveller_type" value="staff">
+                    <label for="staff">Staff</label>
+                    
+                    <input type="radio" id="public" name="traveller_type" value="public">
+                    <label for="public">Public</label>
+                </div>
+
+                <div class="form-group">
+                    <label>Interests:</label><br>
+                    <input type="checkbox" id="islands" name="interests" value="islands">
+                    <label for="islands">Islands</label>
+                    
+                    <input type="checkbox" id="food" name="interests" value="food">
+                    <label for="food">Food</label>
+                    
+                    <input type="checkbox" id="culture" name="interests" value="culture">
+                    <label for="culture">Culture</label>
+                    
+                    <input type="checkbox" id="nature" name="interests" value="nature">
+                    <label for="nature">Nature</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Booking Request</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Terengganu State Tourism Office. All rights reserved.</p>
+        <address>
+            Contact us: <a href="mailto:info@tourismterengganu.my">info@tourismterengganu.my</a><br>
+            Kuala Terengganu, Terengganu Darul Iman, Malaysia.
+        </address>
+    </footer>
+
+</body>
+</html>    
+
