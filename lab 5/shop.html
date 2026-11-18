@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Campus Bookstore</title>
+<link href="https://fonts.googleapis.com/css?family=Roboto:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<!-- 
+    Error 1 (shop.html, Line 7): Incorrect attribute value `rel="stylesheets"` should be `rel="stylesheet"`.
+    Error 2 (shop.html, Line 18): Invalid inline CSS syntax `color=#1B4F72` should use a colon `color: #1B4F72;`.
+    Error 3 (shop.css, Line 2): Typo in font family name `'Robotto'` should be `'Roboto'`.
+    Error 4 (shop.css, Line 3): Missing property syntax value `background-repeat: no repeat;` should be `no-repeat`.
+    Error 5 (shop.css, Line 5): Typo in property name `bacground-position` should be `background-position`.
+    Error 6 (shop.css, Line 12): Missing CSS property declaration context or misplaced ruleset for `background-color: #333;` inside `ul`.
+    Error 7 (shop.css, Line 18): Incorrect display property value `display: inline;` should be `display: block;` for proper padding on nav links.
+    Error 8 (shop.css, Line 23): Malformed CSS selector syntax `li:a:hover` should be `li a:hover`.
+    Error 9 (shop.css, Line 26): Incorrect selector `#products` (HTML id is `product`) and property value `border-collapse: collapsed;` should be `collapse`.
+    Error 10 (shop.css, Line 34): Selector target uses specific child index `tr:nth-child(2)` instead of alternating rows `tr:nth-child(even)`.
+    Error 11 (shop.css, Line 37): Invalid pseudo-class state `tr:hovered` should be `tr:hover`.
+    Error 12 (shop.css, Line 45): Missing semicolon `;` at the end of `background-color: #f1f1f1`.
+-->
+<header>
+    <h1>Campus Bookstore</h1>
+    <p>Textbooks, stationery and more for every student.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#books">Books</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <table id="product">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Price (RM)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Web Design Basics</td>
+                <td>Textbook</td>
+                <td class="price">45.00</td>
+            </tr>
+            <tr>
+                <td>A4 Notebook</td>
+                <td>Stationery</td>
+                <td class="price">6.50</td>
+            </tr>
+            <tr>
+                <td>USB Drive 32GB</td>
+                <td>Gadget</td>
+                <td class="price">25.00</td>
+            </tr>
+            <tr>
+                <td>Highlighter Set</td>
+                <td>Stationery</td>
+                <td class="price">9.90</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<footer>&copy; 2026 Campus Bookstore</footer>
+</body>
+</html>
