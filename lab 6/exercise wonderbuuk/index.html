@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <header>
+            <h1>General Knowledge Quiz</h1>
+            <p>Test your knowledge and see how much you know!</p>
+        </header>
+
+        <main>
+            <section id="quiz-area">
+
+                <div class="quiz-info">
+                    <span id="question-number">Question 1</span>
+                    <span id="score">Score: 0</span>
+                </div>
+
+                <div class="timer-box">
+                    Time left: <span id="timer">15</span> seconds
+                </div>
+
+                <h2 id="question">Question will appear here</h2>
+
+                <div id="answer-options" class="answer-options">
+                </div>
+
+                <p id="feedback" class="feedback"></p>
+
+                <button id="submit-btn" class="main-button" disabled>
+                    Submit Answer
+                </button>
+
+                <button id="next-btn" class="main-button" hidden>
+                    Next Question
+                </button>
+
+            </section>
+
+            <section id="result-area" hidden>
+                <h2>Quiz Completed!</h2>
+                <p id="final-score"></p>
+                <p id="result-message"></p>
+                <button id="restart-btn" class="main-button">
+                    Try Again
+                </button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Good luck and have fun!</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
