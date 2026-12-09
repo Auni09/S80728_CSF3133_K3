@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trail &amp; Tide — Travel Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 3. Side Navigation -->
+  <aside class="sidenav" aria-label="Side Navigation">
+    <div class="brand">Trail &amp; Tide</div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#form-section">Sign In</a>
+      <a href="#slideshow-section">Destinations</a>
+      <a href="#profile-section">Author Profile</a>
+      <a href="#progress-section">Travel Goals</a>
+      <a href="#faq-section">FAQ</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- 1. Transparent Image Text -->
+    <header id="hero" class="hero">
+      <img
+        src="https://i.pinimg.com/474x/2a/63/1d/2a631d3d6664c0c84bf78db4a758a2a9.jpg"
+        alt="Tropical beach and clear blue sky"
+        class="hero-img"
+      />
+      <div class="hero-overlay">
+        <h1>Chase Horizons, Write Stories</h1>
+        <p>Budget itineraries, slow-travel guides, and field notes from around the world.</p>
+      </div>
+    </header>
+
+    <!-- 2. Form on Image -->
+    <section id="form-section" class="form-banner">
+      <img
+        src="https://i.pinimg.com/474x/31/b0/a0/31b0a02dde3c5e1dc2a9b3adbcc210a5.jpg"
+        alt="Mountain lake scenery"
+        class="form-bg-img"
+      />
+      <div class="form-card">
+        <h2>Traveler Member Sign In</h2>
+        <p>Save itineraries and join the trip-planning community.</p>
+        <form id="loginForm">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required />
+
+          <button type="submit" class="btn-primary">Sign In</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="slideshow-section" class="section-box">
+      <h2>Featured Destinations</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80"
+            alt="River valley surrounded by trees and mountains"
+          />
+          <div class="caption">01 / 03 — Misty River Valley</div>
+        </div>
+
+        <div class="slide fade">
+          <img
+            src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1400&q=80"
+            alt="Open road leading toward mountains"
+          />
+          <div class="caption">02 / 03 — Highland Scenic Road Trip</div>
+        </div>
+
+        <div class="slide fade">
+          <img
+            src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1400&q=80"
+            alt="Coastal boats and turquoise water"
+          />
+          <div class="caption">03 / 03 — Island Hopping &amp; Coastlines</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="profile-section" class="section-box">
+      <h2>About the Traveler</h2>
+      <div class="profile-card">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0GG604eo_BSa3zyjy_QW7CZse1nBHloR6RJoNHmazYA&s=10"
+          alt="Travel blogger portrait"
+          class="profile-avatar"
+        />
+        <h3>Jesnita Hudson</h3>
+        <p class="profile-role">Travel Blogger &amp; Documentary Photographer</p>
+        <p class="profile-bio">
+          Exploring regional rail routes, local food markets, and practical solo travel guides.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="progress-section" class="section-box">
+      <h2>Annual Travel Goals</h2>
+      <div class="progress-item">
+        <div class="progress-label">
+          <span>12 Destination Trips</span>
+          <span>75% (9 / 12)</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" data-target="75"></div>
+        </div>
+      </div>
+
+      <div class="progress-item">
+        <div class="progress-label">
+          <span>Published City Guides</span>
+          <span>60%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" data-target="60"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq-section" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible-btn">How do you keep trip costs low?</button>
+      <div class="collapsible-content">
+        <p>
+          Book flights and stays early, rely on trains or buses over taxis, and eat where locals eat.
+        </p>
+      </div>
+
+      <button type="button" class="collapsible-btn">Are these itineraries good for solo travelers?</button>
+      <div class="collapsible-content">
+        <p>
+          Yes. Routes are paced for flexible schedules, walkable neighborhoods, and easy transit connections.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Trail &amp; Tide — Lab Exercise 7 Travel Blog</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

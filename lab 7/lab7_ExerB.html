@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+  <!-- External JavaScript -->
+  <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+  <!-- Fixed vertical side navigation -->
+  <nav class="sidenav" aria-label="Club sections">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <div class="main-content">
+    <!-- Full-width banner with semi-transparent text overlay -->
+    <header class="banner">
+      <img src="kampusfit-banner.jpg" alt="Students training together indoors">
+      <div class="banner-overlay">
+        <h1>KampusFit</h1>
+        <p>Build strength, stay active, and train together on campus.</p>
+      </div>
+    </header>
+
+    <section id="about" class="content-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is a student fitness community open to beginners and regular gym-goers alike.
+        We host weekly group workouts, mobility sessions, and friendly fitness challenges to help
+        students balance study and health.
+      </p>
+    </section>
+
+    <section id="coach" class="content-section">
+      <h2>Meet Your Coach</h2>
+      <div class="profile-card">
+        <img src="coach.jpg" alt="Coach Amirul Hakim" class="profile-img">
+        <h3>Amirul Hakim</h3>
+        <p class="role">Head Strength &amp; Conditioning Coach</p>
+        <p class="bio">
+          Certified fitness trainer with 6 years of coaching experience focusing on safe form,
+          endurance building, and beginner-friendly conditioning routines.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <button type="button" id="contact-btn">Contact</button>
+        <p id="contact-info" class="contact-info" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="join" class="content-section">
+      <h2>Join KampusFit</h2>
+
+      <div class="progress-wrapper">
+        <div class="progress-track">
+          <div class="progress-fill" id="form-progress-bar">0%</div>
+        </div>
+        <p id="progress-status" class="progress-status" aria-live="polite"></p>
+      </div>
+
+      <div class="form-bg">
+        <form id="membership-form" class="signup-form">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" class="track-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="track-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="track-field" required>
+          </div>
+
+          <div class="form-group">
+            <label for="activity">Preferred Activity</label>
+            <select id="activity" name="activity" class="track-field" required>
+              <option value="">-- Select an activity --</option>
+              <option value="circuit">Circuit &amp; Cardio</option>
+              <option value="strength">Strength Training</option>
+              <option value="yoga">Mobility &amp; Stretching</option>
+              <option value="running">Campus Run Club</option>
+            </select>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Application</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

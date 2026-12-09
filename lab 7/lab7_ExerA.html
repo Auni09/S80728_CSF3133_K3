@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerA.css">
+  <!-- External JavaScript (deferred so DOM elements are ready) -->
+  <script src="lab7_ExerA.js" defer></script>
+</head>
+<body>
+  <!-- Error Log from Given Code:
+       Error 1 (Line 9): .banner had position: static instead of position: relative, preventing .banner-text from positioning relative to the banner.
+       Error 2 (Lines 11-12): .banner-text had broken CSS declarations ("left: 50%;" split onto a new line and "white;" split onto a new line) causing syntax errors.
+       Error 3 (Line 12): .banner-text color and background-color were not semi-transparent as required by the problem description.
+       Error 4 (Line 16): .progress-bar width was set to 0 without a unit (0 is acceptable only for zero, though 0% is clearer when animating percentages).
+       Error 5 (Lines 35-47): Stray closing brace "}" and stray line numbers/blank lines appeared inside the HTML body.
+       Error 6 (Line 50): getElementsByClassName("slides") used plural "slides", whereas the HTML elements have class="slide".
+       Error 7 (Line 55): slides[slideIndex] lacked "- 1" because slideIndex is 1-based while HTMLCollection is 0-based (causing undefined access on the last slide).
+       Error 8 (Line 56): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing a function reference, causing infinite recursion.
+       Error 9 (Line 58): showSlides() was called inside its own function body, causing infinite recursion.
+       Error 10 (Line 59): Missing semicolon after "let progress = 0".
+       Error 11 (Line 60): getElementById("Join") used capital "J", while the button has id="join".
+       Error 12 (Line 63): style.width = progress missed the "%" unit, so CSS width remained invalid.
+       Error 13 (Line 64): document.querySelector("collapsible") missed the leading dot "." for the class selector.
+       Error 14 (Line 67): if (panel.style.display = "block") used single "=" assignment instead of "===" comparison, forcing display to "block" on click.
+  -->
+
+  <!-- Fixed left side navigation bar -->
+  <nav class="sidenav" aria-label="Page sections">
+    <a href="#top">Banner &amp; Gallery</a>
+    <a href="#registration">Registration</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <!-- Main content container offset from fixed side navigation -->
+  <div class="main-content" id="top">
+    <!-- Hero banner with semi-transparent overlay text -->
+    <header class="banner">
+      <img src="banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- Automatic slideshow section -->
+    <section class="slideshow-section" aria-label="Event highlights">
+      <div class="slide">
+        <img src="photo1.jpg" alt="Beach clean-up">
+      </div>
+      <div class="slide">
+        <img src="photo2.jpg" alt="Tree planting">
+      </div>
+      <div class="slide">
+        <img src="photo3.jpg" alt="Recycling booth">
+      </div>
+    </section>
+
+    <!-- Volunteer progress bar and controls -->
+    <section id="registration" class="section-box">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="status-msg" class="status-msg" aria-live="polite"></p>
+      <div class="btn-group">
+        <button type="button" id="join">Join as Volunteer</button>
+        <button type="button" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <!-- Collapsible FAQ section -->
+    <section id="faq" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+
+      <button type="button" class="collapsible">Who can join?</button>
+      <div class="content">
+        <p>All UMT students are welcome.</p>
+      </div>
+
+      <button type="button" class="collapsible">What should I bring to the event?</button>
+      <div class="content">
+        <p>Please bring a reusable water bottle, cap or sun protection, and comfortable sports shoes.</p>
+      </div>
+
+      <button type="button" class="collapsible">Will e-certificates or merit points be provided?</button>
+      <div class="content">
+        <p>Yes, registered volunteers who complete the session will receive merit points and an e-certificate.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
