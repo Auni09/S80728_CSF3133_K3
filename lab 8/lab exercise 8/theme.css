@@ -1,0 +1,121 @@
+:root {
+  --bs-primary: #0F172A;
+  --bs-primary-rgb: 15, 23, 42;
+  --bs-body-font-family: "Inter", system-ui, -apple-system, sans-serif;
+  --ft-accent: #38BDF8;
+  --ft-accent-hover: #0EA5E9;
+  --ft-surface: #F8FAFC;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1E293B;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Navbar & Brand Styling */
+.ft-navbar {
+  background-color: var(--bs-primary);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.ft-brand-accent {
+  color: var(--ft-accent);
+}
+
+.ft-navbar .nav-link.active {
+  color: var(--ft-accent);
+  font-weight: 600;
+}
+
+.btn-ft-accent {
+  background-color: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: #0F172A;
+}
+
+.btn-ft-accent:hover,
+.btn-ft-accent:focus-visible {
+  background-color: var(--ft-accent-hover);
+  border-color: var(--ft-accent-hover);
+  color: #0F172A;
+}
+
+/* Hero Banner */
+.ft-hero {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #0C4A6E 100%);
+}
+
+.ft-hero-text {
+  color: #CBD5E1;
+}
+
+.ft-badge {
+  background-color: rgba(56, 189, 248, 0.16);
+  color: #7DD3FC;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.ft-stat-card {
+  background-color: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.ft-stat-num {
+  color: var(--ft-accent);
+}
+
+/* Sections & Cards */
+.ft-heading {
+  color: var(--bs-primary);
+  font-weight: 700;
+}
+
+.ft-divider {
+  width: 52px;
+  height: 3px;
+  background-color: var(--ft-accent);
+  border-radius: 2px;
+}
+
+.ft-surface {
+  background-color: var(--ft-surface);
+}
+
+.ft-mission-box {
+  background-color: var(--ft-surface);
+  border-color: #E2E8F0;
+}
+
+.ft-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ft-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+.ft-pill {
+  background-color: #E0F2FE;
+  color: #0369A1;
+  font-weight: 600;
+}
+
+/* Footer */
+.ft-footer {
+  background-color: var(--bs-primary);
+}
+
+.ft-footer-link {
+  color: #CBD5E1;
+  text-decoration: none;
+}
+
+.ft-footer-link:hover {
+  color: var(--ft-accent);
+}
